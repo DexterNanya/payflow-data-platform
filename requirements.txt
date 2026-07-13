@@ -1,0 +1,8 @@
+pandas
+numpy
+faker
+sqlalchemy
+matplotlib
+scikit-learn
+fastapi
+uvicorn
